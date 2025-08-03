@@ -1,0 +1,13 @@
+<%- include('partials/header', { title: title }) %>
+<div class="container">
+  <h1>Nos Services</h1>
+  <div class="services-grid">
+    <% services.forEach(service => { %>
+    <div class="service-card">
+      <h2><%= service.name %></h2>
+      <p><%= service.description %></p>
+    </div>
+    <% }); %>
+  </div>
+</div>
+<%- include('partials/footer') %>

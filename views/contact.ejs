@@ -1,0 +1,17 @@
+<%- include('partials/header', { title: title }) %>
+<div class="container">
+  <h1>Contactez-nous</h1>
+  <div class="contact-info">
+    <p><strong>Email:</strong> <%= contactInfo.email %></p>
+    <p><strong>Téléphone:</strong> <%= contactInfo.phone %></p>
+    <p><strong>Adresse:</strong> <%= contactInfo.address %></p>
+  </div>
+  <form class="contact-form">
+    <h2>Envoyez-nous un message</h2>
+    <input type="text" placeholder="Votre nom" required />
+    <input type="email" placeholder="Votre email" required />
+    <textarea placeholder="Votre message" rows="5" required></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</div>
+<%- include('partials/footer') %>
